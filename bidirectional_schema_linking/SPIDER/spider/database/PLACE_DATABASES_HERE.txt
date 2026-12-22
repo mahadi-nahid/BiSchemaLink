@@ -1,0 +1,9 @@
+SPIDER databases
+
+Database files are omitted from this release because of their size.
+Place the dataset SQLite databases in this directory, preserving this layout:
+
+    <db_id>/<db_id>.sqlite
+
+Each database must have its own subdirectory, named with its database ID.
+Obtain the databases from the corresponding BIRD or SPIDER dataset distribution.
