@@ -16,12 +16,12 @@ BiSchemaLink implements a context-aware bidirectional schema linking framework f
 
 ## Code and Data 
 
-Coming soon.
+You can find the code in bidirectional_schema_linking directory. We have also shared some sample outputs. 
 
 
 ## Paper 
 
-If you want to cite our papers, please use:
+If you find our work useful or relevant to your research, please consider citing the paper.
 
 
 ```bibtex
