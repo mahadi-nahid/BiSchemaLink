@@ -80,7 +80,7 @@ def get_completion_openrouter(prompt, model=model, temperature=0.3, n=1, max_tok
 
     return completion.choices[0].message.content
 
-def get_completion(prompt, model=model, temparature=0, n=1, max_tokens = 5000):
+def get_completion(prompt, model=model, temparature=0.3, n=1, max_tokens = 5000):
 
     messages = [{"role": "user", "content": prompt}]
 
@@ -128,7 +128,7 @@ def get_completion(prompt, model=model, temparature=0, n=1, max_tokens = 5000):
     # return response.choices[0].message.content
 
 # --------- -------- ---------- --------- --------- ------------- --------------------- ------------- -------------
-def get_completion_gemmini(prompt, temparature=0.1, max_tokens = 5000):
+def get_completion_gemmini(prompt, temparature=0.3, max_tokens = 5000):
     print("gemini")
     # Create the model
     # See https://ai.google.dev/api/python/google/generativeai/GenerativeModel
